@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مفتی نور محمد چشتی صاحب کے بیانات | فکرِ اسلام</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:18px 12px;direction:rtl;text-align:center;font-family:'Noto Nastaliq Urdu',serif;background:#fff4d9;color:#3d3024;line-height:2.1}
+header{max-width:800px;margin:0 auto 18px;padding:20px 12px;color:#fff0c4;background:linear-gradient(145deg,#350b28,#65103f,#350b28);border:2px solid #d8b653;border-radius:22px}
+header h1{color:#ffe49b;font-size:22px}
+.back{display:inline-block;margin:0 auto 18px;padding:8px 17px;color:#381329;background:linear-gradient(135deg,#fff0b1,#d9a638);border:1px solid #d8b653;border-radius:12px;text-decoration:none;font-size:13px}
+.container{max-width:800px;margin:auto}
+.audio-card{margin:12px auto;padding:12px;max-width:600px;background:#e5d5f5;border:1px solid #b99bdc;border-radius:14px}
+.audio-title{color:#50336f;font-size:14px;overflow-wrap:anywhere;margin-bottom:8px}
+audio{width:100%;height:40px}
+.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:8px}
+.actions a{display:inline-block;padding:6px 14px;color:white;background:linear-gradient(135deg,#65458a,#4b2675);border-radius:10px;text-decoration:none;font-size:12px}
+.note{max-width:540px;margin:12px auto;padding:10px;background:white;border:1px solid #d7c4e9;border-radius:12px;color:#624b78;font-size:13px}
+</style>
+</head>
+<body>
+<a class="back" href="other-scholars.html">واپس دیگر علماء کے فولڈروں میں</a>
+<header>
+<h1>حضرت مفتی نور محمد چشتی صاحب</h1>
+<p>بیانات شریف — فکرِ اسلام</p>
+</header>
+<main class="container">
+<div id="audio-list"><div class="note">بیانات لوڈ ہو رہے ہیں۔</div></div>
+</main>
+<script>
+const identifier = "mufti-muhammad-fazal-ahmed-chishti-sahab";
+const list = document.getElementById("audio-list");
+
+function getNumber(name){
+ const match = name.match(/^\s*(\d+)/);
+ return match ? Number(match[1]) : null;
+}
+
+function sortFiles(files){
+ return files.sort((a,b)=>{
+  const na=getNumber(a.name);
+  const nb=getNumber(b.name);
+  if(na!==null && nb!==null) return na-nb;
+  if(na!==null) return -1;
+  if(nb!==null) return 1;
+  return a.name.localeCompare(b.name,undefined,{numeric:true});
+ });
+}
+
+function showMessage(message){
+ list.innerHTML="";
+ const box=document.createElement("div");
+ box.className="note";
+ box.textContent=message;
+ list.appendChild(box);
+}
+
+async function loadAudio(){
+ try{
+  const response=await fetch("https://archive.org/metadata/"+encodeURIComponent(identifier));
+  if(!response.ok) throw new Error("Archive.org response error");
+
+  const data=await response.json();
+  if(!Array.isArray(data.files)) throw new Error("No file list");
+
+  const files=sortFiles(data.files.filter(f=>
+   f.name && f.name.toLowerCase().endsWith(".mp3")
+  ));
+
+  if(!files.length){
+   showMessage("اس مجموعے میں MP3 فائلیں دستیاب نہیں ملیں۔");
+   return;
+  }
+
+  list.innerHTML="";
+
+  files.forEach(file=>{
+   const encoded=file.name.split("/").map(encodeURIComponent).join("/");
+   const url="https://archive.org/download/"+encodeURIComponent(identifier)+"/"+encoded;
+
+   const card=document.createElement("section");
+   card.className="audio-card";
+
+   const title=document.createElement("div");
+   title.className="audio-title";
+   title.textContent=file.name;
+
+   const player=document.createElement("audio");
+   player.controls=true;
+   player.preload="none";
+   player.src=url;
+
+   const actions=document.createElement("div");
+   actions.className="actions";
+
+   const download=document.createElement("a");
+   download.href=url;
+   download.download=file.name;
+   download.textContent="ڈاؤن لوڈ کریں";
+
+   const listen=document.createElement("a");
+   listen.href=url;
+   listen.target="_blank";
+   listen.rel="noopener";
+   listen.textContent="آڈیو الگ کھولیں";
+
+   actions.append(download,listen);
+   card.append(title,player,actions);
+   list.appendChild(card);
+  });
+ }catch(error){
+  showMessage("بیانات لوڈ نہیں ہو سکے۔ Archive.org یا انٹرنیٹ کنکشن کی دستیابی چیک کریں۔");
+  console.error(error);
+ }
+}
+loadAudio();
+</script>
+</body>
+</html>
