@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فکرِ اسلام | مرکزِ فیضانِ اسلام</title>
+<meta name="description" content="فکرِ اسلام، قرآن و سنت کے علمی، روحانی اور اصلاحی بیانات کا مرکز">
+
+<!-- لنک شیئر کرنے پر لوگو دکھانے کے لیے -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="فکرِ اسلام | مرکزِ فیضانِ اسلام">
+<meta property="og:description" content="قرآن و سنت کے علمی، روحانی اور اصلاحی بیانات کا مرکز">
+<meta property="og:image" content="https://fekreislam.github.io/fekre-islam.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:url" content="https://fekreislam.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://fekreislam.github.io/fekre-islam.png">
+
+<link rel="icon" type="image/png" href="./fekre-islam.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:'Noto Nastaliq Urdu',serif;
+  direction:rtl;
+  text-align:center;
+  background:#fff4d9;
+  color:#3d3024;
+  line-height:2.1;
+}
+header{
+  background:linear-gradient(140deg,#31051f,#650b43,#31051f);
+  color:#fff0c4;
+  padding:20px 14px;
+  border-bottom:4px solid #e8b94e;
+}
+.logo{
+  display:block;
+  width:min(100%,260px);
+  height:auto;
+  margin:0 auto 10px;
+  border-radius:14px;
+}
+header h1{
+  margin:0;
+  font-size:22px;
+  color:#ffdf91;
+}
+header p{
+  margin:4px 0 0;
+  font-size:13px;
+}
+main{
+  max-width:760px;
+  margin:0 auto;
+  padding:18px 12px;
+}
+.box{
+  background:linear-gradient(145deg,#350b28,#65103f,#350b28);
+  color:#fff0c4;
+  border:2px solid #e8b94e;
+  border-radius:16px;
+  padding:16px 14px;
+  margin-bottom:16px;
+}
+.astana-img{
+  display:block;
+  width:min(100%,210px);
+  aspect-ratio:1/1;
+  object-fit:cover;
+  margin:0 auto 10px;
+  border-radius:12px;
+  border:1.5px solid #e8b94e;
+}
+.box h2{
+  margin:4px 0;
+  font-size:20px;
+  color:#ffe3a0;
+}
+.box p{
+  margin:4px 0;
+  font-size:14px;
+}
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+  gap:10px;
+  margin:16px 0;
+}
+.card{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:12px 10px;
+  background:linear-gradient(145deg,#064638,#08745a,#073c32);
+  color:#fff;
+  text-decoration:none;
+  border:2px solid #d8b653;
+  border-radius:20px;
+}
+.card .icon{
+  font-size:22px;
+  line-height:1.3;
+  font-family:Arial,sans-serif;
+}
+.card h3{
+  margin:2px 0;
+  font-size:15px;
+  color:#ffe49b;
+}
+.card p{
+  margin:0 0 6px;
+  font-size:11px;
+  line-height:1.5;
+}
+.btn{
+  display:inline-block;
+  padding:3px 12px;
+  background:linear-gradient(135deg,#fff0b1,#d9a638);
+  color:#381329;
+  border-radius:10px;
+  font-size:11px;
+  font-weight:bold;
+  text-decoration:none;
+  border:none;
+  cursor:pointer;
+}
+.section-box{
+  background:#fffaf0;
+  border:2px solid #d8b653;
+  border-radius:16px;
+  padding:14px;
+  margin-top:14px;
+}
+.item-link{
+  display:block;
+  margin:8px 0;
+  padding:10px 12px;
+  background:#53083f;
+  color:#fff0b4;
+  text-decoration:none;
+  border:1.5px solid #d8b653;
+  border-radius:14px;
+  font-size:14px;
+}
+.hidden{display:none!important}
+footer{
+  margin-top:20px;
+  padding:16px 10px;
+  background:linear-gradient(135deg,#29051e,#4c0b37,#29051e);
+  color:#ffe2a0;
+  border-top:2px solid #d5ad54;
+  font-size:13px;
+}
+.owner{
+  font-size:18px;
+  font-weight:bold;
+  color:#ffdf83;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <img class="logo" src="./fekre-islam.png" alt="فکرِ اسلام لوگو">
+  <h1>فکرِ اسلام | مرکزِ فیضانِ اسلام</h1>
+  <p>قرآن و سنت کے علمی، روحانی اور اصلاحی بیانات کا مرکز</p>
+</header>
+
+<main>
+  <div class="box">
+    <img class="astana-img" src="./astana-new.jpg" alt="آستانہ عالیہ فریدآباد شریف">
+    <h2>آستانہ عالیہ فریدآباد شریف</h2>
+    <p>علم و فضل کا روحانی مرکز</p>
+  </div>
+
+  <div class="box">
+    <h2>ایک مؤدبانہ گزارش</h2>
+    <p>اگر آپ کو ہماری یہ کاوش پسند آئے تو براہِ کرم ایک مرتبہ سورۃ الفاتحہ شریف پڑھ کر میرے والدِ محترم کو ایصالِ ثواب فرما دیں۔</p>
+    <p><strong>جزاکم اللہ تعالیٰ احسن الجزاء</strong></p>
+  </div>
+
+  <section id="home-cards" class="cards">
+    <a href="audio-library.html" class="card">
+      <div class="icon">🎧</div>
+      <h3>آڈیو بیانات</h3>
+      <p>علماء کرام کے بیانات، گفتگو و کلام</p>
+      <span class="btn">آڈیو گیلری کھولیں</span>
+    </a>
+
+    <button type="button" class="card" onclick="openSection('video-area')">
+      <div class="icon">🎥</div>
+      <h3>ویڈیو بیانات</h3>
+      <p>علماء کرام و مشائخ عظام کے خطابات</p>
+      <span class="btn">ویڈیو سیکشن کھولیں</span>
+    </button>
+
+    <button type="button" class="card" onclick="openSection('ref-area')">
+      <div class="icon">📚</div>
+      <h3>حوالہ جات</h3>
+      <p>علمی و اصلاحی حوالہ جاتی صفحات</p>
+      <span class="btn">حوالہ جات کھولیں</span>
+    </button>
+
+    <a href="daawat-islami.html" class="card">
+      <div class="icon">🕌</div>
+      <h3>دعوتِ اسلامی</h3>
+      <p>علماء و مشائخ کی نظر میں</p>
+      <span class="btn">صفحہ کھولیں</span>
+    </a>
+  </section>
+
+  <section id="video-area" class="section-box hidden">
+    <button type="button" class="btn" onclick="showMain()">واپس مرکزی حصے پر</button>
+    <h2>ویڈیو بیانات</h2>
+    <div id="dynamic-scholars">ویڈیو فہرست لوڈ ہو رہی ہے...</div>
+  </section>
+
+  <section id="ref-area" class="section-box hidden">
+    <button type="button" class="btn" onclick="showMain()">واپس مرکزی حصے پر</button>
+    <h2>حوالہ جات</h2>
+    <a class="item-link" href="tehreek-labbaik.html">تحریک لبیک شریعت کے آئینے میں</a>
+    <a class="item-link" href="engineer-mirza.html">انجینیئر محمد علی مرزا کا علمی محاسبہ</a>
+    <a class="item-link" href="pir-naseer.html">پیر نصیرالدین نصیر</a>
+    <a class="item-link" href="rawafiz.html">ردِ روافض</a>
+  </section>
+</main>
+
+<footer>
+  <div>آپ کی دعاؤں کا طلبگار بندہ</div>
+  <div class="owner">حقیر محمد عدنان چشتی</div>
+  <div>فکرِ اسلام — مرکزِ فیضانِ اسلام © 2026</div>
+</footer>
+
+<script>
+function showMain() {
+  document.getElementById("home-cards").classList.remove("hidden");
+  document.getElementById("video-area").classList.add("hidden");
+  document.getElementById("ref-area").classList.add("hidden");
+}
+
+async function openSection(id) {
+  document.getElementById("home-cards").classList.add("hidden");
+  document.getElementById("video-area").classList.add("hidden");
+  document.getElementById("ref-area").classList.add("hidden");
+  document.getElementById(id).classList.remove("hidden");
+
+  if (id === "video-area") {
+    const box = document.getElementById("dynamic-scholars");
+    try {
+      const res = await fetch("./data.json?v=" + Date.now(), { cache: "no-store" });
+      const data = await res.json();
+      box.innerHTML = "";
+      (data.scholars || []).forEach((s) => {
+        const div = document.createElement("div");
+        div.className = "item-link";
+        div.textContent = s.name;
+        box.appendChild(div);
+      });
+    } catch (e) {
+      box.textContent = "علماء کی فہرست لوڈ نہیں ہو سکی۔";
+    }
+  }
+}
+</script>
+</body>
+</html>
